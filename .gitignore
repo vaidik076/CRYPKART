@@ -1,0 +1,30 @@
+# Node and dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Hardhat build files
+artifacts/
+cache/
+typechain/
+build/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/project settings
+.vscode/
+.idea/
+
+# Temporary or local tools
+.qodo/
+coverage/
+coverage.json
+
+# Logs
+*.log
